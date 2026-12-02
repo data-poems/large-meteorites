@@ -20,9 +20,7 @@ size_categories:
 
 # Large Meteorites (1kg+) - NASA Catalog
 
-4,871 significant meteorite specimens weighing at least 1 kilogram
-
-NASA meteorite catalog filtered to substantial specimens (1kg+). These larger meteorites are rare, scientifically valuable, and often found in museum collections worldwide.
+4,871 meteorite specimens weighing at least 1 kilogram, filtered from NASA's meteorite catalog.
 
 ## Dataset Structure
 
@@ -38,7 +36,7 @@ dataset = load_dataset("lukeslp/large-meteorites")
 
 # Or load from local files
 import json
-with open('data.json') as f:
+with open('large_meteorites.json') as f:
     data = json.load(f)
 ```
 
@@ -56,14 +54,7 @@ with open('data.json') as f:
 
 ## Distribution
 
-- **GitHub**: [lukeslp/large-meteorites](https://github.com/lukeslp/large-meteorites)
-
-## Author
-
-**Luke Steuber**
-- Website: [lukesteuber.com](https://lukesteuber.com)
-- Bluesky: [@lukesteuber.com](https://bsky.app/profile/lukesteuber.com)
-- Email: luke@lukesteuber.com
+- **GitHub**: [data-poems/large-meteorites](https://github.com/data-poems/large-meteorites)
 
 ## License
 
