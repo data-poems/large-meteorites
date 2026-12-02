@@ -1,5 +1,4 @@
 ---
-license: cc0-1.0
 task_categories:
   - feature-extraction
 language:
@@ -58,4 +57,4 @@ with open('large_meteorites.json') as f:
 
 ## License
 
-CC0-1.0
+I dedicate only rights I hold in my contributions under CC0-1.0. The underlying records are third-party data; their source terms and redistribution rights remain unverified. See [license information](LICENSE.md).

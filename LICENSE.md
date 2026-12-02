@@ -1,20 +1,16 @@
 # License Information
 
-## Public Domain (CC0 1.0)
+## CC0 1.0 Dedication
 
-This dataset is released under **CC0 1.0 Universal (Public Domain Dedication)**.
+I dedicate any rights I hold in my contributions to this dataset under **CC0 1.0 Universal (Public Domain Dedication)**. This dedication does not establish or override rights in the underlying third-party source data.
 
 ### Source Data License
 
-The underlying data comes from **NASA Meteoritical Bulletin**, which is a U.S. Government work and in the public domain under Title 17, Section 105 of the United States Code.
+The repository identifies the underlying data as records from the **Meteoritical Bulletin**, obtained through NASA's Open Data Portal. The historical portal URL is listed below.
 
-### What This Means
+I have not verified the original source's terms or redistribution rights. The repository contains no source license or permission record establishing those rights, and distribution through NASA's portal does not establish government authorship. The source data's licensing status remains unresolved.
 
-**You are free to:**
-- Share: Copy and redistribute the material in any medium or format
-- Adapt: Remix, transform, and build upon the material for any purpose, even commercially
-
-**No conditions:** You do not need to give attribution (though it is appreciated).
+The CC0 dedication above applies only to rights I hold. It is not evidence that the complete dataset is public domain or that third-party material can be redistributed without conditions.
 
 ### Recommended Citation
 
@@ -23,7 +19,7 @@ Steuber, L. (2026). Large Meteorites 1kg+ - NASA Catalog [Dataset].
 Hugging Face. https://huggingface.co/datasets/lukeslp/large-meteorites
 ```
 
-Original data: NASA Open Data Portal
+Historical source reference: NASA Open Data Portal
 https://data.nasa.gov/Space-Science/Meteorite-Landings/gh4g-9sfh
 
 ### Full License Text

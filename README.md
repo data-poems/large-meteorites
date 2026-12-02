@@ -1,5 +1,4 @@
 ---
-license: cc0-1.0
 task_categories:
   - feature-extraction
 language:
@@ -111,7 +110,9 @@ irons = df[df['meteorite_class'].str.contains('Iron', na=False)]
 
 ## Source & License
 
-Public domain (U.S. government work). Data from the Meteoritical Bulletin by way of NASA's Open Data Portal. The portal page it came from (data.nasa.gov/dataset/meteorite-landings) is no longer online.
+The underlying records are third-party data identified in this repository as coming from the Meteoritical Bulletin by way of NASA's Open Data Portal. The historical source reference is recorded in [LICENSE.md](LICENSE.md).
+
+I have not verified the original source's terms or redistribution rights. Distribution through NASA's portal does not establish government authorship or public-domain status. My existing CC0 dedication covers only rights I hold in my contributions; the source data's licensing status remains unresolved. See [license information](LICENSE.md) for the scope of that dedication.
 
 ## Distribution
 
@@ -125,9 +126,8 @@ Public domain (U.S. government work). Data from the Meteoritical Bulletin by way
   "@context": "https://schema.org",
   "@type": "Dataset",
   "name": "Large Meteorites (1kg+) - NASA Catalog",
-  "description": "4,871 significant meteorite specimens weighing at least 1 kilogram from NASA's Meteoritical Bulletin. Includes mass, classification, and fall type data.",
+  "description": "4,871 significant meteorite specimens weighing at least 1 kilogram from a catalog distributed through NASA's Open Data Portal. Includes mass, classification, and fall type data.",
   "url": "https://huggingface.co/datasets/lukeslp/large-meteorites",
-  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
   "creator": {
     "@type": "Person",
     "name": "Luke Steuber",
